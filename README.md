@@ -20,6 +20,14 @@ Project: [debian-homelab](https://github.com/Katiuxa/debian-homelab)
 
 Custom firmware development for microcontrollers.
 
+- **[META RADAR PRESENCE](https://github.com/Katiuxa/Meta-Radar-Presence)**: Wi-Fi presence monitor for the **M5Stack Cardputer ADV** (ESP32-S3 / Stamp-S3A, 8 MB Flash, no PSRAM). Current release 1.0.21.
+- Sees phones and computers arrive and leave. The opening sweeps learn who is already there. After that, a real arrival or departure is what it reports. Name a device from the list. A private MAC shows as Phone/tablet, the gateway as Router, and a known maker when the address matches.
+- Remote watch opens a public page from a QR code. The address is a `bore.pub` link, never the home IP. The phone opens it in a browser, with or without sound. No app and no account.
+- Rest from the menu keeps the screen off and shows a small notice. Rest from the QR stays silent. Names and the log go to the microSD, or to flash if there is no card.
+- Built with C++ / PlatformIO. M5Burner writes the full DIO flash image.
+
+Project: [Meta-Radar-Presence](https://github.com/Katiuxa/Meta-Radar-Presence) · [1.0.21](https://github.com/Katiuxa/Meta-Radar-Presence/releases/tag/v1.0.21)
+
 - **[META TV](https://github.com/Katiuxa/Meta-TV-IR)**: Infrared scanner and local Wi-Fi TV control for the **M5Stack Cardputer ADV** (ESP32-S3 / Stamp-S3A, 8 MB Flash, no PSRAM). Current release 1.1.10.
 - Infrared: regional brand filtering, Auto-Sweep with freeze-on-reaction, stealth probe (`MUTE` / `VOL+`), full remote, favorites, and continuous ON/OFF brute force.
 - Wi-Fi: the password is typed on the device and remembered. The search only listens for TVs that announce themselves. YouTube opens from an 11-character id or from a normal link. Samsung, LG, Sony, Roku, Panasonic, and Philips also take a network remote. Other sets stay on infrared.
@@ -59,6 +67,6 @@ Classic and historical board games: rule engines, UI, web, and Android.
 
 - Systems & Networking: Linux (Debian), Bash, systemd, SSH, Tailscale, TigerVNC, zRAM.
 - Development: Python, C++, JavaScript, HTML/CSS, SQLite, REST APIs.
-- Embedded & Hardware: ESP32-S3, M5Stack Cardputer ADV, PlatformIO, infrared protocols, local Wi-Fi (listen-only discovery, YouTube, network remote).
+- Embedded & Hardware: ESP32-S3, M5Stack Cardputer ADV, PlatformIO, infrared protocols, Wi-Fi presence, local Wi-Fi (listen-only discovery, YouTube, network remote).
 - Media Processing & CLI: FFmpeg, yt-dlp, Calibre (`ebook-convert`).
 - Tools: Git/GitHub, Capacitor / Android.
