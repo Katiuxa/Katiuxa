@@ -26,7 +26,7 @@ Custom firmware development for microcontrollers.
 - Rest from the menu keeps the screen off and shows a small notice. Rest from the QR stays silent. Names and the log go to the microSD, or to flash if there is no card.
 - Built with C++ / PlatformIO. M5Burner writes the full DIO flash image.
 
-Project: [Meta-Radar-Presence](https://github.com/Katiuxa/Meta-Radar-Presence) · M5Burner
+Project: [Meta-Radar-Presence](https://github.com/Katiuxa/Meta-Radar-Presence) · [M5Burner](https://burner.m5stack.com/P4AETB)
 
 - **[META TV](https://github.com/Katiuxa/Meta-TV-IR)**: Infrared scanner and local Wi-Fi TV control for the **M5Stack Cardputer ADV** (ESP32-S3 / Stamp-S3A, 8 MB Flash, no PSRAM). Current release 1.1.10.
 - Infrared: regional brand filtering, Auto-Sweep with freeze-on-reaction, stealth probe (`MUTE` / `VOL+`), full remote, favorites, and continuous ON/OFF brute force.
