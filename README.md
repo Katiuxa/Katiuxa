@@ -20,7 +20,7 @@ Project: [debian-homelab](https://github.com/Katiuxa/debian-homelab)
 
 Custom firmware development for microcontrollers.
 
-- **[META RADAR PRESENCE](https://github.com/Katiuxa/Meta-Radar-Presence)**: Wi-Fi presence monitor for the **M5Stack Cardputer ADV** (ESP32-S3 / Stamp-S3A, 8 MB Flash, no PSRAM). Current release 1.0.21.
+- **[META RADAR PRESENCE](https://github.com/Katiuxa/Meta-Radar-Presence)**: Wi-Fi presence monitor for the **M5Stack Cardputer ADV** (ESP32-S3 / Stamp-S3A, 8 MB Flash, no PSRAM). Current release 1.5.
 - Sees phones and computers arrive and leave. The opening sweeps learn who is already there. After that, a real arrival or departure is what it reports. Name a device from the list. A private MAC shows as Phone/tablet, the gateway as Router, and a known maker when the address matches.
 - Remote watch opens a public page from a QR code. The phone opens it in a browser, with or without sound. No app and no account.
 - Rest from the menu keeps the screen off and shows a small notice. Rest from the QR stays silent. Names and the log go to the microSD, or to flash if there is no card.
